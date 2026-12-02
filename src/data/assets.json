@@ -1,0 +1,230 @@
+{
+  "aerial": {
+    "alt": "",
+    "width": 2000,
+    "height": 1125,
+    "src": "/images/aerial-1920.webp",
+    "srcSet": "/images/aerial-640.webp 640w, /images/aerial-1280.webp 1280w, /images/aerial-1920.webp 1920w",
+    "crops": {}
+  },
+  "yogaShala": {
+    "alt": "",
+    "width": 2000,
+    "height": 1333,
+    "src": "/images/yogaShala-1280.webp",
+    "srcSet": "/images/yogaShala-640.webp 640w, /images/yogaShala-1280.webp 1280w",
+    "crops": {
+      "portrait": {
+        "src": "/images/yogaShala-portrait.webp",
+        "srcSet": "/images/yogaShala-portrait.webp 800w",
+        "width": 800,
+        "height": 1200
+      }
+    }
+  },
+  "pool": {
+    "alt": "",
+    "width": 2000,
+    "height": 1125,
+    "src": "/images/pool-1280.webp",
+    "srcSet": "/images/pool-640.webp 640w, /images/pool-1280.webp 1280w",
+    "crops": {
+      "portrait": {
+        "src": "/images/pool-portrait.webp",
+        "srcSet": "/images/pool-portrait.webp 800w",
+        "width": 800,
+        "height": 1200
+      }
+    }
+  },
+  "aerialYoga": {
+    "alt": "",
+    "width": 1600,
+    "height": 1201,
+    "src": "/images/aerialYoga-1280.webp",
+    "srcSet": "/images/aerialYoga-640.webp 640w, /images/aerialYoga-1280.webp 1280w",
+    "crops": {
+      "portrait": {
+        "src": "/images/aerialYoga-portrait.webp",
+        "srcSet": "/images/aerialYoga-portrait.webp 800w",
+        "width": 800,
+        "height": 1200
+      }
+    }
+  },
+  "poolGarden": {
+    "alt": "",
+    "width": 1200,
+    "height": 901,
+    "src": "/images/poolGarden-1280.webp",
+    "srcSet": "/images/poolGarden-640.webp 640w, /images/poolGarden-1280.webp 1200w",
+    "crops": {
+      "portrait": {
+        "src": "/images/poolGarden-portrait.webp",
+        "srcSet": "/images/poolGarden-portrait.webp 800w",
+        "width": 800,
+        "height": 1200
+      }
+    }
+  },
+  "dining": {
+    "alt": "",
+    "width": 1600,
+    "height": 2400,
+    "src": "/images/dining-1280.webp",
+    "srcSet": "/images/dining-640.webp 640w, /images/dining-1280.webp 1280w",
+    "crops": {
+      "portrait": {
+        "src": "/images/dining-portrait.webp",
+        "srcSet": "/images/dining-portrait.webp 800w",
+        "width": 800,
+        "height": 1200
+      },
+      "square": {
+        "src": "/images/dining-square.webp",
+        "srcSet": "/images/dining-square.webp 800w",
+        "width": 800,
+        "height": 800
+      }
+    }
+  },
+  "building": {
+    "alt": "",
+    "width": 1707,
+    "height": 2560,
+    "src": "/images/building-1920.webp",
+    "srcSet": "/images/building-640.webp 640w, /images/building-1280.webp 1280w, /images/building-1920.webp 1707w",
+    "crops": {
+      "portrait": {
+        "src": "/images/building-portrait.webp",
+        "srcSet": "/images/building-portrait.webp 800w",
+        "width": 800,
+        "height": 1200
+      }
+    }
+  },
+  "sound": {
+    "alt": "",
+    "width": 2000,
+    "height": 1300,
+    "src": "/images/sound-1280.webp",
+    "srcSet": "/images/sound-640.webp 640w, /images/sound-1280.webp 1280w",
+    "crops": {
+      "portrait": {
+        "src": "/images/sound-portrait.webp",
+        "srcSet": "/images/sound-portrait.webp 800w",
+        "width": 800,
+        "height": 1200
+      },
+      "square": {
+        "src": "/images/sound-square.webp",
+        "srcSet": "/images/sound-square.webp 800w",
+        "width": 800,
+        "height": 800
+      }
+    }
+  },
+  "melukat": {
+    "alt": "",
+    "width": 2000,
+    "height": 1300,
+    "src": "/images/melukat-1280.webp",
+    "srcSet": "/images/melukat-640.webp 640w, /images/melukat-1280.webp 1280w",
+    "crops": {
+      "portrait": {
+        "src": "/images/melukat-portrait.webp",
+        "srcSet": "/images/melukat-portrait.webp 800w",
+        "width": 800,
+        "height": 1200
+      },
+      "square": {
+        "src": "/images/melukat-square.webp",
+        "srcSet": "/images/melukat-square.webp 800w",
+        "width": 800,
+        "height": 800
+      }
+    }
+  },
+  "communityYoga": {
+    "alt": "",
+    "width": 1707,
+    "height": 2560,
+    "src": "/images/communityYoga-1280.webp",
+    "srcSet": "/images/communityYoga-640.webp 640w, /images/communityYoga-1280.webp 1280w",
+    "crops": {
+      "portrait": {
+        "src": "/images/communityYoga-portrait.webp",
+        "srcSet": "/images/communityYoga-portrait.webp 800w",
+        "width": 800,
+        "height": 1200
+      },
+      "square": {
+        "src": "/images/communityYoga-square.webp",
+        "srcSet": "/images/communityYoga-square.webp 800w",
+        "width": 800,
+        "height": 800
+      }
+    }
+  },
+  "room": {
+    "alt": "",
+    "width": 1600,
+    "height": 1201,
+    "src": "/images/room-1280.webp",
+    "srcSet": "/images/room-640.webp 640w, /images/room-1280.webp 1280w",
+    "crops": {
+      "portrait": {
+        "src": "/images/room-portrait.webp",
+        "srcSet": "/images/room-portrait.webp 800w",
+        "width": 800,
+        "height": 1200
+      }
+    }
+  },
+  "resortAerial": {
+    "alt": "",
+    "width": 1440,
+    "height": 2560,
+    "src": "/images/resortAerial-1920.webp",
+    "srcSet": "/images/resortAerial-640.webp 640w, /images/resortAerial-1280.webp 1280w, /images/resortAerial-1920.webp 1440w",
+    "crops": {
+      "portrait": {
+        "src": "/images/resortAerial-portrait.webp",
+        "srcSet": "/images/resortAerial-portrait.webp 800w",
+        "width": 800,
+        "height": 1200
+      }
+    }
+  },
+  "crew": {
+    "alt": "",
+    "width": 2000,
+    "height": 1300,
+    "src": "/images/crew-1280.webp",
+    "srcSet": "/images/crew-640.webp 640w, /images/crew-1280.webp 1280w",
+    "crops": {
+      "portrait": {
+        "src": "/images/crew-portrait.webp",
+        "srcSet": "/images/crew-portrait.webp 800w",
+        "width": 800,
+        "height": 1200
+      }
+    }
+  },
+  "journalBali": {
+    "alt": "",
+    "width": 1024,
+    "height": 683,
+    "src": "/images/journalBali-1280.webp",
+    "srcSet": "/images/journalBali-640.webp 640w, /images/journalBali-1280.webp 1024w",
+    "crops": {}
+  },
+  "journalPrivate": {
+    "alt": "",
+    "width": 768,
+    "height": 1024,
+    "src": "/images/journalPrivate-1280.webp",
+    "srcSet": "/images/journalPrivate-640.webp 640w, /images/journalPrivate-1280.webp 768w",
+    "crops": {}
+  }
+}

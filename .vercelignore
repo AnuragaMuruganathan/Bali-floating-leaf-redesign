@@ -1,0 +1,9 @@
+.source-assets/
+audit/
+qa/
+qa-live/
+node_modules/
+.next/
+*.log
+.env*
+.vercel/

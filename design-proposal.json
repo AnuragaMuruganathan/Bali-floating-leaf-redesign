@@ -1,0 +1,18 @@
+{
+  "site": "floatingleaf",
+  "industry": "wellness-retreat",
+  "style": {
+    "primary": "#12 Organic Modernism",
+    "supporting": ["#46 Tactile / Textural UI"],
+    "layout": ["#62 Asymmetric Grid Design", "#66 One-Page Scrolling Design"],
+    "interaction": ["#71 Micro-interaction-Driven UI"]
+  },
+  "fonts": ["Poppins"],
+  "palette": ["#4C7436", "#183C2C", "#B7C99A", "#F4F0E6"],
+  "hero": "full-bleed original retreat video with left-aligned editorial copy and two internal CTAs",
+  "sections": ["video hero", "pool-shaped triptych", "editorial retreat cards", "hover-responsive experience mosaic", "tight facility gallery", "values accordion", "testimonial composition", "journal rows", "contact and compact footer"],
+  "motifs": ["three-lobed healing-pool footprint echoed in image masks"],
+  "components": ["PoolTriptych", "ExperienceExplorer", "ContactComposer", "FooterHeight"],
+  "header": "non-sticky forest bar with original white logo and internal anchors",
+  "footer": "single compact forest grid"
+}
